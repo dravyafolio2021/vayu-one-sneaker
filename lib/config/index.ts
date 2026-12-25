@@ -36,9 +36,9 @@ export const shopConfig = {
     },
   },
   localization: {
-    country: "US",
+    country: "IN",
     language: "EN",
-    locale: "en-US" as const,
+    locale: "en-IN" as const,
   },
   pdp: {
     bundles: {
@@ -78,8 +78,8 @@ export const shopConfig = {
   },
   site: {
     description:
-      "A Storefront Built on Vercel Shop. Agent-ready commerce, powered by Shopify, Next, and Eve.",
-    name: "Vercel Shop",
+      "VAYU One, the everyday city sneaker. A CRO-led, agent-ready Shopify storefront concept by Claraverse.",
+    name: "VAYU",
     url: defaultUrl,
   },
 } satisfies ShopConfig;
